@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/16/2026, 6:35:10 AM",
+  "last_updated": "12/16/2026, 6:35:57 AM",
   "games_checked": 9,
   "games_with_open_spots": 6,
   "open_games": [
@@ -8,42 +8,42 @@
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=1369",
       "current_spots": 3,
       "open_spots": 14,
-      "last_checked": "12/16/2026, 6:35:10 AM"
+      "last_checked": "12/16/2026, 6:35:56 AM"
     },
     {
       "game": "Let It Slide",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=970",
       "current_spots": 6,
       "open_spots": 11,
-      "last_checked": "12/16/2026, 6:35:09 AM"
+      "last_checked": "12/16/2026, 6:35:54 AM"
     },
     {
       "game": "Kreludan Mining Corp.",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=404",
       "current_spots": 8,
       "open_spots": 9,
-      "last_checked": "12/16/2026, 6:35:06 AM"
+      "last_checked": "12/16/2026, 6:35:54 AM"
     },
     {
       "game": "Hot Dog Hero",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=965",
       "current_spots": 9,
       "open_spots": 8,
-      "last_checked": "12/16/2026, 6:35:05 AM"
+      "last_checked": "12/16/2026, 6:35:53 AM"
     },
     {
       "game": "Zurroball",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=207",
       "current_spots": 9,
       "open_spots": 8,
-      "last_checked": "12/16/2026, 6:35:10 AM"
+      "last_checked": "12/16/2026, 6:35:57 AM"
     },
     {
       "game": "Deckball",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=82",
       "current_spots": 16,
       "open_spots": 1,
-      "last_checked": "12/16/2026, 6:35:03 AM"
+      "last_checked": "12/16/2026, 6:35:48 AM"
     }
   ]
 }
