@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/26/2026, 4:36:54 PM",
+  "last_updated": "12/26/2026, 4:49:46 PM",
   "games_checked": 9,
   "games_with_open_spots": 5,
   "open_games": [
@@ -8,35 +8,35 @@
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=965",
       "current_spots": 0,
       "open_spots": 17,
-      "last_checked": "12/26/2026, 4:36:50 PM"
+      "last_checked": "12/26/2026, 4:49:38 PM"
     },
     {
       "game": "Pakiko",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=1369",
       "current_spots": 7,
       "open_spots": 10,
-      "last_checked": "12/26/2026, 4:36:52 PM"
+      "last_checked": "12/26/2026, 4:49:44 PM"
     },
     {
       "game": "Let It Slide",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=970",
       "current_spots": 11,
       "open_spots": 6,
-      "last_checked": "12/26/2026, 4:36:52 PM"
+      "last_checked": "12/26/2026, 4:49:41 PM"
     },
     {
       "game": "Zurroball",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=207",
       "current_spots": 11,
       "open_spots": 6,
-      "last_checked": "12/26/2026, 4:36:54 PM"
+      "last_checked": "12/26/2026, 4:49:46 PM"
     },
     {
       "game": "Kreludan Mining Corp.",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=404",
       "current_spots": 12,
       "open_spots": 5,
-      "last_checked": "12/26/2026, 4:36:51 PM"
+      "last_checked": "12/26/2026, 4:49:39 PM"
     }
   ]
 }
