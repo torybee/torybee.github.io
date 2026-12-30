@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/30/2026, 9:04:11 AM",
+  "last_updated": "12/30/2026, 9:07:52 AM",
   "games_checked": 9,
   "games_with_open_spots": 3,
   "open_games": [
@@ -8,21 +8,21 @@
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=965",
       "current_spots": 0,
       "open_spots": 17,
-      "last_checked": "12/30/2026, 9:04:07 AM"
+      "last_checked": "12/30/2026, 9:07:45 AM"
     },
     {
       "game": "Kreludan Mining Corp.",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=404",
       "current_spots": 16,
       "open_spots": 1,
-      "last_checked": "12/30/2026, 9:04:08 AM"
+      "last_checked": "12/30/2026, 9:07:47 AM"
     },
     {
       "game": "Pakiko",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=1369",
       "current_spots": 16,
       "open_spots": 1,
-      "last_checked": "12/30/2026, 9:04:10 AM"
+      "last_checked": "12/30/2026, 9:07:51 AM"
     }
   ]
 }
