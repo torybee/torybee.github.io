@@ -1,28 +1,14 @@
 {
-  "last_updated": "12/30/2026, 11:14:28 AM",
+  "last_updated": "12/31/2026, 7:15:29 AM",
   "games_checked": 9,
-  "games_with_open_spots": 3,
+  "games_with_open_spots": 1,
   "open_games": [
     {
       "game": "Hot Dog Hero",
       "url": "https://www.neopets.com/games/hiscores.phtml?game_id=965",
       "current_spots": 0,
       "open_spots": 17,
-      "last_checked": "12/30/2026, 11:14:22 AM"
-    },
-    {
-      "game": "Kreludan Mining Corp.",
-      "url": "https://www.neopets.com/games/hiscores.phtml?game_id=404",
-      "current_spots": 16,
-      "open_spots": 1,
-      "last_checked": "12/30/2026, 11:14:24 AM"
-    },
-    {
-      "game": "Pakiko",
-      "url": "https://www.neopets.com/games/hiscores.phtml?game_id=1369",
-      "current_spots": 16,
-      "open_spots": 1,
-      "last_checked": "12/30/2026, 11:14:27 AM"
+      "last_checked": "12/31/2026, 7:15:16 AM"
     }
   ]
 }
